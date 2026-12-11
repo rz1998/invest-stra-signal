@@ -42,9 +42,9 @@
  *
  * @Author: rz1998 rz1998@126.com
  * @Date: 2023-07-11 14:13:25
- * @LastEditors: rz1998 rz1998@126.com
- * @LastEditTime: 2023-09-13 21:34:53
- * @FilePath: /new/mnt/raid0/onedrive/zy/coding/workspace/github.com/rz1998/invest/stra/signal/types/signalStra/types.go
+ * @LastEditors: error: error: git config user.name & please set dead value or install git && error: git config user.email & please set dead value or install git & please set dead value or install git
+ * @LastEditTime: 2024-06-19 05:37:28
+ * @FilePath: /trade/home/rz1998/workspace/github.com/rz1998/invest/stra/signal/types/signalStra/types.go
  * @Description:
  *
  */
@@ -54,7 +54,7 @@ package signalStra
 import (
 	"fmt"
 
-	"github.com/rz1998/invest-basic/types/investBasic"
+	investBasic "github.com/rz1998/invest-basic"
 )
 
 type SSignalShort struct {
@@ -66,23 +66,23 @@ type SSignalShort struct {
 
 type SSignalStra struct {
 	// 策略名（必填）
-	NameStra string `json:"nameStra"`
+	NameStra string `json:"nameStra,omitempty"`
 	// 信号产生时间（选填）
-	TimeSignalCreated int64 `json:"timeSignalCreated"`
+	TimeSignalCreated int64 `json:"timeSignalCreated,omitempty"`
 	// 信号建议下单时间（选填）
-	TimeSignalSuggested int64 `json:"timeSignalSuggested"`
+	TimeSignalSuggested int64 `json:"timeSignalSuggested,omitempty"`
 	// 信号对应证券（必填）
-	UniqueCode string `json:"uniqueCode"`
+	UniqueCode string `json:"uniqueCode,omitempty"`
 	// 交易方向 1买；2卖（必填）
 	TradeDir investBasic.EDirTrade `json:"tradeDir"`
 	// 信号类型（选填）
-	TypeSignal int `json:"typeSignal"`
+	TypeSignal int `json:"typeSignal,omitempty"`
 	// 仓位 比如：半仓0.5，全仓1（选填，不填时平均分配）
-	Priority float64 `json:"priority"`
+	Priority float64 `json:"priority,omitempty"`
 	// 下单价格（必填）
-	Price int64 `json:"price"`
+	Price int64 `json:"price,omitempty"`
 	// 下单数量（选填）
-	Vol int64 `json:"vol"`
+	Vol int64 `json:"vol,omitempty"`
 }
 
 func (signal *SSignalStra) String() string {

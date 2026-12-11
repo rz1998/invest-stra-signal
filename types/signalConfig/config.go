@@ -11,23 +11,15 @@
  *
  * @Author: rz1998 rz1998@126.com
  * @Date: 2023-08-08 11:17:38
- * @LastEditors: rz1998 rz1998@126.com
- * @LastEditTime: 2023-12-08 10:33:08
- * @FilePath: /signal/types/signalConfig/config.go
+ * @LastEditors: error: error: git config user.name & please set dead value or install git && error: git config user.email & please set dead value or install git & please set dead value or install git
+ * @LastEditTime: 2024-11-01 00:19:46
+ * @FilePath: /tradeNew/home/rz1998/workspace/github.com/rz1998/invest/stra/signal/types/signalConfig/config.go
  * @Description:
  *
  */
 
 package signalConfig
 
-type ConfMqtt struct {
-	Broker string
-	Port   int
-	Usr    string
-	Psw    string
-}
-
 type ConfApiSignal struct {
-	PMqtt  ConfMqtt
 	Topics []string `json:",optional"`
 }
